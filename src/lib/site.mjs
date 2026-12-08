@@ -94,6 +94,19 @@ export const SITES = [
 	},
 	{
 		group: 'reference',
+		name: { en: 'ZZZ Wiki', 'zh-TW': '絕區零 Wiki' },
+		root: '/zzz-wiki/',
+		sitemap: '/zzz-wiki/sitemap-index.xml',
+		url: { en: '/zzz-wiki/', 'zh-TW': '/zzz-wiki/zh-tw/' },
+		llms: { en: '/zzz-wiki/llms.txt', 'zh-TW': '/zzz-wiki/zh-tw/llms.txt' },
+		brief: { en: 'Unofficial reference for Zenless Zone Zero', 'zh-TW': '《絕區零》非官方資料站' },
+		about: {
+			en: 'Unofficial reference for the game Zenless Zone Zero (global service), in five languages: agents, W-Engines, Drive Discs, versions, Signal Search and player guides',
+			'zh-TW': '遊戲《絕區零》國際服的非官方資料站，五種語言：代理人、音擎、驅動光碟、版本、調頻與玩家攻略',
+		},
+	},
+	{
+		group: 'reference',
 		name: { en: 'Stitch 中文教學', 'zh-TW': 'Stitch 中文教學' },
 		root: '/stitch-zh/',
 		sitemap: '/stitch-zh/sitemap-index.xml',
