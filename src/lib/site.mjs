@@ -107,6 +107,19 @@ export const SITES = [
 	},
 	{
 		group: 'reference',
+		name: { en: 'WuWa Wiki', 'zh-TW': '鳴潮 Wiki' },
+		root: '/wuwa-wiki/',
+		sitemap: '/wuwa-wiki/sitemap-index.xml',
+		url: { en: '/wuwa-wiki/', 'zh-TW': '/wuwa-wiki/zh-tw/' },
+		llms: { en: '/wuwa-wiki/llms.txt', 'zh-TW': '/wuwa-wiki/zh-tw/llms.txt' },
+		brief: { en: 'Unofficial reference for Wuthering Waves', 'zh-TW': '《鳴潮》非官方資料站' },
+		about: {
+			en: 'Unofficial reference for the game Wuthering Waves (global service), in five languages: Resonators, weapons, Echoes, Sonata effects, versions, Convene, the main story and player guides',
+			'zh-TW': '遊戲《鳴潮》國際服的非官方資料站，五種語言：共鳴者、武器、聲骸、合鳴效果、版本、喚取、潮汐任務與玩家攻略',
+		},
+	},
+	{
+		group: 'reference',
 		name: { en: 'Stitch 中文教學', 'zh-TW': 'Stitch 中文教學' },
 		root: '/stitch-zh/',
 		sitemap: '/stitch-zh/sitemap-index.xml',
