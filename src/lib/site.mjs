@@ -120,6 +120,19 @@ export const SITES = [
 	},
 	{
 		group: 'reference',
+		name: { en: 'DNA Wiki', 'zh-TW': '二重螺旋 Wiki' },
+		root: '/dna-wiki/',
+		sitemap: '/dna-wiki/sitemap-index.xml',
+		url: { en: '/dna-wiki/', 'zh-TW': '/dna-wiki/zh-tw/' },
+		llms: { en: '/dna-wiki/llms.txt', 'zh-TW': '/dna-wiki/zh-tw/llms.txt' },
+		brief: { en: 'Unofficial reference for Duet Night Abyss', 'zh-TW': '《二重螺旋》非官方資料站' },
+		about: {
+			en: 'Unofficial reference for the game Duet Night Abyss (二重螺旋, global service), in five languages: the playable characters, their skills and Introns, and the version that added each',
+			'zh-TW': '遊戲《二重螺旋》國際服的非官方資料站，五種語言：可操作角色、技能與溯源，以及各角色推出的版本',
+		},
+	},
+	{
+		group: 'reference',
 		name: { en: 'Stitch 中文教學', 'zh-TW': 'Stitch 中文教學' },
 		root: '/stitch-zh/',
 		sitemap: '/stitch-zh/sitemap-index.xml',
