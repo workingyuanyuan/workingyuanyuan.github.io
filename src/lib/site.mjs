@@ -133,6 +133,19 @@ export const SITES = [
 	},
 	{
 		group: 'reference',
+		name: { en: 'Chaos Zero Nightmare Wiki', 'zh-TW': '卡厄思夢境 Wiki' },
+		root: '/czn-wiki/',
+		sitemap: '/czn-wiki/sitemap-index.xml',
+		url: { en: '/czn-wiki/', 'zh-TW': '/czn-wiki/zh-tw/' },
+		llms: { en: '/czn-wiki/llms.txt', 'zh-TW': '/czn-wiki/zh-tw/llms.txt' },
+		brief: { en: 'Unofficial reference for Chaos Zero Nightmare', 'zh-TW': '《卡厄思夢境》非官方資料站' },
+		about: {
+			en: 'Unofficial reference for the game Chaos Zero Nightmare (卡厄思夢境, global service), in five languages: combatants, partners, Memory Fragments, rescues, Save Data, seasons and player guides',
+			'zh-TW': '遊戲《卡厄思夢境》國際服的非官方資料站，五種語言：戰鬥員、夥伴、記憶碎片、救援、存檔資料、賽季與玩家攻略',
+		},
+	},
+	{
+		group: 'reference',
 		name: { en: 'Stitch 中文教學', 'zh-TW': 'Stitch 中文教學' },
 		root: '/stitch-zh/',
 		sitemap: '/stitch-zh/sitemap-index.xml',
