@@ -153,8 +153,8 @@ export const SITES = [
 		llms: { en: '/silver-palace-wiki/llms.txt', 'zh-TW': '/silver-palace-wiki/zh-tw/llms.txt' },
 		brief: { en: 'Unofficial reference for Silver Palace', 'zh-TW': '《白銀之城》非官方資料站' },
 		about: {
-			en: 'Unofficial reference for the game Silver Palace (白銀之城, global service), in five languages: the playable characters and their skills, Motives, gear sets, catalysts, versions and banners, combat, elements, servers, system requirements and player guides',
-			'zh-TW': '遊戲《白銀之城》國際服的非官方資料站，五種語言：可操作角色與技能、動機、套裝、催化劑、版本與卡池、戰鬥、屬性、伺服器、配備需求與玩家攻略',
+			en: 'Unofficial reference for the game Silver Palace (白銀之城, global service), in five languages: the playable characters with their skills, stats, talents and upgrade materials, Motives, gear sets, catalysts, versions and banners, combat, elements, servers, system requirements and player guides',
+			'zh-TW': '遊戲《白銀之城》國際服的非官方資料站，五種語言：可操作角色的技能、數值、天賦與養成材料、動機、套裝、催化劑、版本與卡池、戰鬥、屬性、伺服器、配備需求與玩家攻略',
 		},
 	},
 	{
