@@ -1,0 +1,53 @@
+---
+// Privacy policy of the owner's Google OAuth client "Agent Notebook" (Google Cloud project
+// agent-notebook-b84f56). Google asks for a public policy address before such a client leaves
+// testing; the client's branding page links here. One bilingual page, like the 404 page:
+// it is not part of the index, so it has no Markdown twin and stays out of the sitemap.
+import Head from '../components/Head.astro';
+import '../styles/site.css';
+import { SITE, NAME } from '../lib/site.mjs';
+
+const UPDATED = '2026-12-15';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<Head title={`Privacy policy: Agent Notebook | ${NAME}`} description="Privacy policy of Agent Notebook, a Google OAuth client used only by the owner of yuanaruru.com.">
+			<link rel="canonical" href={SITE + '/privacy/'} />
+			<meta name="robots" content="noindex" />
+		</Head>
+	</head>
+	<body>
+		<main>
+			<h1>Privacy policy: Agent Notebook</h1>
+			<p>
+				Agent Notebook is a Google OAuth client. Only the owner of <a href="/">{NAME}</a> uses it, on their own
+				computers, so that their own scripts and AI agents can work with their own Google account: notebooks in
+				NotebookLM and files in Google Drive, such as backups.
+			</p>
+			<ul>
+				<li>It reads and changes only the data of the account that signed in, and only when the owner runs those tools.</li>
+				<li>What it fetches stays on the owner's computers and in the same Google account. It is not sold, shared with anyone else or used for advertising.</li>
+				<li>Its access tokens are kept only on the owner's computers. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+				<li>The sites under {NAME} do not use this client and collect no personal data through it.</li>
+			</ul>
+			<p>Last updated {UPDATED}.</p>
+
+			<section lang="zh-TW">
+				<h2>隱私權政策：Agent Notebook</h2>
+				<p>
+					Agent Notebook 是一個 Google OAuth 用戶端，只有 <a href="/zh-tw/">{NAME}</a> 的擁有者在自己的電腦上使用，
+					讓自己的腳本和 AI 代理存取自己的 Google 帳戶：NotebookLM 的筆記本，以及 Google 雲端硬碟裡的檔案（例如備份）。
+				</p>
+				<ul>
+					<li>它只讀取和修改登入帳戶自己的資料，而且只在擁有者執行這些工具時才會存取。</li>
+					<li>取得的資料只留在擁有者的電腦和同一個 Google 帳戶裡，不會出售、不會提供給他人，也不會用於廣告。</li>
+					<li>存取權杖只存放在擁有者的電腦上。隨時可以在 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> 撤銷授權。</li>
+					<li>{NAME} 底下的網站都不使用這個用戶端，也不會透過它收集任何個人資料。</li>
+				</ul>
+				<p>最後更新：{UPDATED}。</p>
+			</section>
+		</main>
+	</body>
+</html>
