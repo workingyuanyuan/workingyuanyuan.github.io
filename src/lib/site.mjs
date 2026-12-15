@@ -146,6 +146,19 @@ export const SITES = [
 	},
 	{
 		group: 'reference',
+		name: { en: 'Silver Palace Wiki', 'zh-TW': '白銀之城 Wiki' },
+		root: '/silver-palace-wiki/',
+		sitemap: '/silver-palace-wiki/sitemap-index.xml',
+		url: { en: '/silver-palace-wiki/', 'zh-TW': '/silver-palace-wiki/zh-tw/' },
+		llms: { en: '/silver-palace-wiki/llms.txt', 'zh-TW': '/silver-palace-wiki/zh-tw/llms.txt' },
+		brief: { en: 'Unofficial reference for Silver Palace', 'zh-TW': '《白銀之城》非官方資料站' },
+		about: {
+			en: 'Unofficial reference for the game Silver Palace (白銀之城, global service), in five languages: the playable characters, versions and banners, and player guides',
+			'zh-TW': '遊戲《白銀之城》國際服的非官方資料站，五種語言：可操作角色、版本與卡池，以及玩家攻略',
+		},
+	},
+	{
+		group: 'reference',
 		name: { en: 'Stitch 中文教學', 'zh-TW': 'Stitch 中文教學' },
 		root: '/stitch-zh/',
 		sitemap: '/stitch-zh/sitemap-index.xml',
