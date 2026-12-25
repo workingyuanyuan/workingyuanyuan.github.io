@@ -1,8 +1,6 @@
 import type { APIRoute } from 'astro';
 import { DOMAIN, SITE, CRAWLERS, SITES } from '../lib/site.mjs';
 
-export const prerender = true;
-
 // Content signals state how the content may be used after access:
 // search = search indexes, ai-input = grounding AI answers, ai-train = model training.
 // This file is served for the whole domain, so it also covers the project sites under it.
