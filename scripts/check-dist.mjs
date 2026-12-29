@@ -315,8 +315,8 @@ async function main() {
 		for (const locale of LOCALES) {
 			const dir = join(reposContent, locale.dir, 'repos');
 			const there = readdirSync(dir).filter((f) => f.endsWith('.md') && f !== 'index.md').map((f) => `${locale.dir ? locale.dir + '/' : ''}repos/${f.slice(0, -3)}`);
-			const here = MOVED.filter((p) => p.lang === locale.lang).map((p) => p.id);
-			for (const id of there) if (!here.includes(id)) fail(`/${id}/`, 'page of the repository site without an old address here');
+			const here = MOVED.filter((p) => p.lang === locale.lang).map((p) => p.to.slice(MOVED_TO.length + 1, -1));
+			for (const id of there) if (!here.includes(id)) fail(`/${id}/`, 'page of the repository site that no old address leads to');
 			for (const id of here) if (!there.includes(id)) fail(`/${id}/`, 'old address leads to a page the repository site does not have');
 		}
 	}

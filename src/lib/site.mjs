@@ -382,12 +382,14 @@ const MOVED_REPOS = [
 	'skill-md-collections',
 	'tw-highschool-ai-activity-daily',
 ];
+/** Repositories merged into another since then, whose page there has the other's name. */
+const MERGED = { 'iphone-18-pro-teardown': 'model-demos' };
 export const MOVED_TO = `${DOMAIN}/github-repositories`;
 /** `{ id, lang, to }`: old page id (`repos/kage`, `zh-tw/repos/kage`) and its new HTML address. */
 export const MOVED = LOCALES.flatMap((locale) =>
 	MOVED_REPOS.map((slug) => {
-		const id = `${locale.dir ? locale.dir + '/' : ''}repos/${slug}`;
-		return { id, lang: locale.lang, to: `${MOVED_TO}/${id}/` };
+		const dir = `${locale.dir ? locale.dir + '/' : ''}repos/`;
+		return { id: dir + slug, lang: locale.lang, to: `${MOVED_TO}/${dir}${MERGED[slug] ?? slug}/` };
 	})
 );
 
