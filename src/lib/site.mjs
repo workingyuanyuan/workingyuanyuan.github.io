@@ -222,14 +222,14 @@ export const SITES = [
 	},
 	{
 		group: 'project',
-		name: { en: 'iPhone 18 Pro teardown', 'zh-TW': 'iPhone 18 Pro 拆解' },
-		root: '/iphone-18-pro-teardown/',
-		sitemap: '/iphone-18-pro-teardown/sitemap.xml',
-		url: { en: '/iphone-18-pro-teardown/', 'zh-TW': '/iphone-18-pro-teardown/' },
-		brief: { en: 'Interactive 3D teardown', 'zh-TW': '互動式 3D 拆解' },
+		name: { en: 'Model demos', 'zh-TW': '測試模型能力的 Demo' },
+		root: '/model-demos/',
+		sitemap: '/model-demos/sitemap.xml',
+		url: { en: '/model-demos/', 'zh-TW': '/model-demos/' },
+		brief: { en: '3D web demos made by AI models', 'zh-TW': 'AI 模型做的 3D 網頁作品' },
 		about: {
-			en: 'Interactive 3D teardown of the iPhone 18 Pro, for education',
-			'zh-TW': '教育用途的 iPhone 18 Pro 互動式 3D 拆解網頁',
+			en: 'Web demos that show what AI models can build: The Ninth Shop (a first-person game), an iPhone 18 Pro teardown and a spinning-top physics lab',
+			'zh-TW': '展示 AI 模型能做到什麼的網頁作品：第一人稱遊戲 The Ninth Shop、iPhone 18 Pro 拆解和戰鬥陀螺物理實驗室',
 		},
 	},
 	{
